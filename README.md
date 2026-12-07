@@ -1,1 +1,0 @@
-# thelegacyofjavanese.com
